@@ -1,6 +1,31 @@
 # Redis Practice
 
-A hands-on Node.js repository for learning Redis data structures and common application patterns. The server exposes small Express examples for Redis strings, hashes, keys with TTLs, and lists.
+A hands-on Node.js and Express repository for practicing Redis data structures and real application patterns. It serves as a continuously growing learning workspace covering caching, temporary data, profile storage, queues, and Redis-backed application features.
+
+Built while exploring Redis in depth, with Docker-based local infrastructure and small, isolated examples that demonstrate when and why to use each Redis structure.
+
+## Learning Goals
+
+- Understand Redis data structures and their application-level use cases.
+- Compare approaches such as JSON strings versus hashes.
+- Practice TTLs, key naming, queues, and cache behavior.
+- Learn Redis integration with Node.js using `ioredis`.
+- Explore Express APIs backed by Redis.
+- Progress toward production patterns such as BullMQ, retries, rate limiting, Streams, atomic operations, and scaling.
+
+## Topics Covered
+
+- Redis strings and key-value storage
+- Redis hashes and hash field updates
+- JSON storage inside Redis
+- Key existence and deletion
+- Time-to-live (TTL) and OTP expiry
+- Redis lists for FIFO-style queue behavior
+- Redis and MongoDB health checks
+- Docker Compose for local Redis and MongoDB services
+- Express route organization and REST-style examples
+
+Future topics will be added as separate examples while this repository grows.
 
 ## Prerequisites
 
